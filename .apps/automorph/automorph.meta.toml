@@ -1,0 +1,40 @@
+[app]
+description = "Patches Android apps automatically and shares them with your devices"
+helptext = "{{|App|}}AutoMorph{{[-]}} downloads Android apps, patches them with Morphe Desktop and offers the results in a web portal. It builds them again when the patches or the apps are updated."
+website = "https://github.com/holjab/AutoMorph"
+
+["automorph<__instance>:BASE_URL"]
+helpline = "Address that Obtainium and F-Droid clients download from if you don't use a tunnel, such as http://192.168.1.100:8080."
+helptext = "Only used if no address is set in AutoMorph itself."
+
+["automorph<__instance>:CLOUDFLARE_TUNNEL_URL"]
+helpline = "Public address of your Cloudflare Tunnel, if you use one."
+helptext = "This only tells AutoMorph the address. The tunnel itself runs in its own container, such as Cloudflared."
+
+["automorph<__instance>:GITHUB_TOKEN"]
+helpline = "GitHub token for more than 60 requests an hour. Leave blank unless you use many patch repositories."
+helptext = "Create it at https://github.com/settings/tokens. It needs no permissions."
+
+["automorph<__instance>:GOOPDL_AAS_TOKEN"]
+helpline = "AAS token of the Google account in GOOPDL_ACCOUNT_EMAIL."
+helptext = "https://github.com/EFForg/apkeep/blob/master/USAGE-google-play.md describes how to get one."
+
+["automorph<__instance>:GOOPDL_ACCOUNT_EMAIL"]
+helpline = "Google account for downloads from Google Play. Leave blank to download anonymously."
+helptext = "Use a spare account, never your main one. Anonymous downloads often fail on a rented server."
+
+["automorph<__instance>:PANGOLIN_URL"]
+helpline = "Public address of your Pangolin tunnel, if you use one."
+helptext = "This only tells AutoMorph the address. The tunnel itself runs in its own container."
+
+["automorph<__instance>:SMTP_PASSWORD"]
+helpline = "Password for sending email reports."
+helptext = "Gmail needs an app password: https://myaccount.google.com/apppasswords"
+
+["automorph<__instance>:SMTP_USERNAME"]
+helpline = "User name for sending email reports."
+helptext = "Set the mail server, the sender and the recipients in AutoMorph itself."
+
+["automorph<__instance>:TAILSCALE_FUNNEL_URL"]
+helpline = "Public address of your Tailscale Funnel, if you use one."
+helptext = "This only tells AutoMorph the address. The Funnel itself runs on the host."
